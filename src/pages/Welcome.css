@@ -1,0 +1,72 @@
+.welcome-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* This pushes everything to the bottom */
+  height: 100%;
+  padding: 30px 20px;
+  background-color: #f7f8f9;
+}
+
+.welcome-content {
+  margin-bottom: 10px;
+}
+
+.welcome-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1d2226;
+  margin-bottom: 12px;
+}
+
+.welcome-subtitle {
+  font-size: 16px;
+  color: #6c757d;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.welcome-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Base button styling */
+.btn-primary, .btn-secondary {
+  width: 100%;
+  padding: 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+/* Primary Purple Button */
+.btn-primary {
+  background-color: #6c63ff; 
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Secondary Light Purple Button */
+.btn-secondary {
+  background-color: #d1c4e9; 
+  color: #1d2226;
+}
+
+.btn-secondary:hover {
+  opacity: 0.9;
+}
+
+.welcome-image {
+  width: 100%;
+  max-width: 180px; /* Adjust this to make your image larger or smaller */
+  margin: 0 auto 90px auto; /* Centers the image and adds space before the buttons */
+  display: block;
+  object-fit: contain;
+}

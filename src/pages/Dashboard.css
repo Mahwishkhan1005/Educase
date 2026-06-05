@@ -1,0 +1,117 @@
+/* Container takes full height */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f7f8f9; /* The standard gray background */
+}
+
+/* White header with bottom border */
+.dashboard-header {
+  background-color: #ffffff;
+  padding: 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between; /* Pushes the title left and button right */
+  align-items: center; /* Vertically centers them */
+}
+
+.dashboard-header h2 {
+  font-size: 18px;
+  color: #1d2226;
+  font-weight: 600;
+  margin: 0; /* Removes default margin so it aligns perfectly */
+}
+
+/* --- Logout Button Styling --- */
+.btn-logout {
+  padding: 8px 16px; 
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  background-color: #6c63ff; /* Primary purple color */
+  color: #ffffff; /* White text for contrast */
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-logout:hover {
+  opacity: 0.9;
+}
+
+/* The gray content area */
+.dashboard-content {
+  padding: 24px 20px;
+  flex: 1;
+}
+
+/* --- Profile Section Layout --- */
+.profile-section {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+/* Avatar & Badge Positioning */
+.avatar-container {
+  position: relative;
+  width: 72px;
+  height: 72px;
+}
+
+.avatar-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover; /* Ensures the image fills the circle perfectly */
+}
+
+.camera-badge {
+  position: absolute;
+  bottom: 0px;
+  right: -4px;
+  background-color: #6c63ff; /* The primary purple color */
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #f7f8f9; /* Gives it the cutout look against the background */
+}
+
+/* User Text Layout */
+.user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1d2226;
+}
+
+.user-email {
+  font-size: 14px;
+  font-weight: 500;
+  color: #1d2226;
+}
+
+/* --- Description Text --- */
+.description-text {
+  font-size: 14px;
+  color: #4a4a4a;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+/* --- The Dotted Line --- */
+.divider {
+  border: none;
+  border-top: 1px dashed #cccccc;
+  margin: 0 -20px; /* Pulls the line all the way to the edges of the screen */
+}

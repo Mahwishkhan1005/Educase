@@ -1,0 +1,161 @@
+.signup-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: #f7f8f9;
+}
+
+.signup-header {
+  padding: 30px 20px 20px 20px;
+}
+
+.signup-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1d2226;
+  line-height: 1.2;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden; /* Contains the scrolling to just the inputs */
+}
+
+.scrollable-inputs {
+  padding: 0 20px;
+  flex: 1;
+  overflow-y: auto; /* Allows scrolling if the screen is small */
+  display: flex;
+  flex-direction: column;
+  gap: 22px; /* Spacing between inputs */
+  padding-top: 10px;
+  padding-bottom: 20px;
+}
+
+/* --- Input Group & Overlapping Labels --- */
+.input-group {
+  position: relative;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px;
+  left: 12px;
+  background-color: #f7f8f9;
+  padding: 0 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6c63ff; 
+  z-index: 1;
+}
+
+.required {
+  color: red;
+  margin-left: 2px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  background-color: transparent;
+  color: #1d2226;
+}
+
+.input-group input:focus {
+  border-color: #6c63ff;
+}
+
+/* --- Radio Buttons --- */
+.radio-group-container {
+  margin-top: 5px;
+}
+
+.radio-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1d2226;
+  margin-bottom: 10px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+/* Custom Radio Button Styling */
+.radio-container {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+  font-size: 14px;
+  user-select: none;
+  padding-left: 28px;
+}
+
+.radio-container input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+/* The outer circle */
+.checkmark {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 20px;
+  background-color: #fff;
+  border: 1px solid #cbcbcb;
+  border-radius: 50%;
+}
+
+/* Inner dot when checked */
+.radio-container input:checked ~ .checkmark::after {
+  content: "";
+  position: absolute;
+  display: block;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #6c63ff;
+}
+
+.radio-container input:checked ~ .checkmark {
+  border-color: #6c63ff;
+}
+
+/* --- Fixed Submit Button --- */
+.submit-wrapper {
+  padding: 20px;
+  background-color: #f7f8f9;
+  border-top: 1px solid rgba(0,0,0,0.05); /* Slight separation line */
+}
+
+.btn-signup {
+  width: 100%;
+  padding: 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  background-color: #6c63ff;
+  color: #ffffff;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.btn-signup:hover {
+  opacity: 0.9;
+}

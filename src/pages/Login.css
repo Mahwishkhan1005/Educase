@@ -1,0 +1,86 @@
+.login-container {
+  padding: 30px 20px;
+  background-color: #f7f8f9;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1d2226;
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.login-subtitle {
+  font-size: 16px;
+  color: #6c757d;
+  line-height: 1.5;
+  margin-bottom: 40px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* --- The Overlapping Label Trick --- */
+.input-group {
+  position: relative;
+}
+
+.input-group label {
+  position: absolute;
+  top: -8px; /* Pulls the text up to sit directly on the border */
+  left: 12px;
+  background-color: #f7f8f9; /* Matches the background color to "cut" the border */
+  padding: 0 5px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6c63ff; /* Purple accent color */
+  z-index: 1;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #cbcbcb;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  background-color: transparent;
+  color: #1d2226;
+}
+
+.input-group input:focus {
+  border-color: #6c63ff; /* Purple border on focus */
+}
+
+/* --- Button Styling --- */
+.btn-login {
+  width: 100%;
+  padding: 16px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  background-color: #cbcbcb; /* Default gray state */
+  color: #ffffff;
+  cursor: not-allowed;
+  margin-top: 10px;
+  transition: all 0.2s ease;
+}
+
+/* When the inputs are filled, the button becomes active and purple */
+.btn-login.active {
+  background-color: #cbcbcb; /* Use your specific gray hex if you prefer, or the purple below */
+  background-color: #6c63ff; /* Active Purple State */
+  cursor: pointer;
+}
+
+.btn-login.active:hover {
+  opacity: 0.9;
+}
